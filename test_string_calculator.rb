@@ -26,4 +26,8 @@ class TestStringCalculator < Minitest::Test
   def test_add_with_newline_and_comma
     assert_equal 6, @calculator.add("1\n2,3")
   end
+
+  def test_add_for_cusom_delimeter
+    assert_equal 8, @calculator.add("//;\n1;2,5")
+  end
 end
