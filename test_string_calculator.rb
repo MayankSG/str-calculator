@@ -22,4 +22,8 @@ class TestStringCalculator < Minitest::Test
   def test_add_for_multiple_numbers
     assert_equal 15, @calculator.add("1,2,3,4,5")
   end
+
+  def test_add_with_newline_and_comma
+    assert_equal 6, @calculator.add("1\n2,3")
+  end
 end
