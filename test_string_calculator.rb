@@ -30,4 +30,12 @@ class TestStringCalculator < Minitest::Test
   def test_integration_add_for_cusom_delimeter
     assert_equal 8, @calculator.add("//;\n1;2,5")
   end
+
+  def test_add_throw_error_for_negative_numbers
+    error = assert_raises(ArgumentError) do
+      @calculator.add("1,-2,3,-4")
+    end
+
+    assert_equal "negative numbers not allowed -2,-4", error.message 
+  end 
 end
