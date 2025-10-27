@@ -1,5 +1,5 @@
 require 'minitest/autorun'
-require_relative 'services/number_string_parser'
+require_relative '../services/number_string_parser'
 
 class TestNumberStringParser < Minitest::Test
 
