@@ -19,4 +19,7 @@ class TestStringCalculator < Minitest::Test
     assert_equal 6, @calculator.add("1,5")
   end
 
+  def test_add_for_multiple_numbers
+    assert_equal 15, @calculator.add("1,2,3,4,5")
+  end
 end
